@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "title": "Rafada | Traslado del aeropuerto de Yeda a La Meca",
+    "description": "Traslados privados entre el aeropuerto de Yeda, La Meca y Medina. Reserva rápida por WhatsApp, conductores profesionales y precios publicados."
+  },
+  "nav": {
+    "service": "Servicio",
+    "fleet": "Flota",
+    "prices": "Precios",
+    "reviews": "Opiniones",
+    "faq": "Preguntas",
+    "contact": "Contacto"
+  },
+  "cta": {
+    "book": "Reservar viaje",
+    "whatsapp": "WhatsApp",
+    "call": "Llamar",
+    "viewPrices": "Ver precios"
+  },
+  "hero": {
+    "eyebrow": "Transporte de peregrinos — Yeda · La Meca · Medina",
+    "title": "Del aeropuerto de Yeda a La Meca,",
+    "accent": "con la comodidad que su viaje merece",
+    "sub": "Coche privado y conductor esperando en llegadas, precios publicados desde el principio y una reserva de un minuto.",
+    "chips": [
+      "Recibimiento en la terminal",
+      "Precio fijo publicado",
+      "Servicio 24 horas"
+    ]
+  },
+  "form": {
+    "title": "Reserve en un minuto",
+    "route": "Ruta",
+    "date": "Fecha",
+    "time": "Hora",
+    "passengers": "Pasajeros",
+    "vehicle": "Vehículo",
+    "name": "Nombre",
+    "phone": "Teléfono móvil",
+    "submit": "Enviar reserva por WhatsApp",
+    "estimate": "Precio estimado",
+    "pending": "Se confirma al contactar",
+    "errRequired": "Este campo es obligatorio",
+    "errPhone": "Introduzca un número válido",
+    "sent": "Su mensaje de reserva está listo en WhatsApp. Envíelo y confirmaremos la recogida.",
+    "sentHint": "¿No se abrió WhatsApp? Pulse aquí.",
+    "disclaimer": "No se cobra nada en este sitio. La confirmación se hace con el equipo de reservas."
+  },
+  "service": {
+    "title": "Traslados entre Yeda y La Meca",
+    "body": "La ruta del aeropuerto Rey Abdulaziz a La Meca es nuestro servicio principal. Su coche espera en llegadas, el conductor sigue su vuelo y lo recibe por su nombre.",
+    "bullets": [
+      "Seguimiento del vuelo y recogida ajustada si hay retraso",
+      "Recibimiento con cartel con su nombre en la terminal",
+      "60 minutos de espera gratis tras el aterrizaje"
+    ],
+    "from": "Aeropuerto Rey Abdulaziz (JED)",
+    "to": "La Meca",
+    "distance": "Distancia",
+    "duration": "Duración",
+    "price": "Desde",
+    "cta": "Reservar esta ruta"
+  },
+  "features": {
+    "title": "Por qué Rafada",
+    "sub": "Detalles pequeños que marcan la diferencia en un viaje largo.",
+    "items": [
+      {
+        "t": "Conductores profesionales",
+        "b": "Conocen las carreteras y los lugares sagrados, y hablan árabe e inglés."
+      },
+      {
+        "t": "Precios publicados",
+        "b": "El precio que ve es el que paga, con peajes incluidos."
+      },
+      {
+        "t": "Flota moderna",
+        "b": "Coches limpios y con aire acondicionado, sillas infantiles si se piden."
+      },
+      {
+        "t": "Apoyo 24 horas",
+        "b": "Un equipo que responde por WhatsApp antes y durante el viaje."
+      }
+    ]
+  },
+  "fleet": {
+    "title": "Elija su coche",
+    "sub": "Cinco clases para viajeros solos, familias y grupos.",
+    "seats": "plazas",
+    "bags": "maletas",
+    "from": "Desde",
+    "choose": "Elegir este coche",
+    "popular": "El más reservado",
+    "pending": "Se confirma al reservar"
+  },
+  "vehicles": {
+    "astaria": {
+      "name": "Familia grande",
+      "model": "Toyota Staria"
+    },
+    "family": {
+      "name": "Familiar",
+      "model": "Hyundai H1"
+    },
+    "hiace": {
+      "name": "Furgoneta de grupo",
+      "model": "Toyota Hiace"
+    },
+    "sedan": {
+      "name": "Berlina",
+      "model": "Toyota Camry"
+    },
+    "luxury": {
+      "name": "Lujo",
+      "model": "Ford Torres"
+    }
+  },
+  "routes": {
+    "jeddah_makkah": "Aeropuerto de Yeda a La Meca",
+    "makkah_jeddah": "La Meca al aeropuerto de Yeda",
+    "jeddah_madinah": "Aeropuerto de Yeda a Medina",
+    "makkah_madinah": "La Meca a Medina",
+    "jeddah_taif": "Yeda y Taif"
+  },
+  "prices": {
+    "title": "Precios",
+    "sub": "Por trayecto, con peajes y espera en el aeropuerto incluidos.",
+    "note": "Precios en riyales saudíes. Las rutas sin precio se cotizan al contactar.",
+    "route": "Ruta",
+    "vehicle": "Clase de vehículo",
+    "price": "Precio",
+    "pending": "Se confirma al contactar",
+    "todo": "Precio en actualización"
+  },
+  "reviews": {
+    "title": "Opiniones",
+    "sub": "Opiniones reales, publicadas con permiso del cliente.",
+    "sampleTag": "Ejemplo — sustituir por una opinión real",
+    "quote": "Espacio reservado para una opinión real: el trayecto, la puntualidad y el confort del coche.",
+    "name": "Nombre del cliente"
+  },
+  "faq": {
+    "title": "Preguntas",
+    "sub": "Lo que más preguntan antes de reservar.",
+    "items": [
+      {
+        "q": "¿Cómo reservo?",
+        "a": "Elija la ruta y la fecha y envíe el formulario, o escríbanos por WhatsApp. Confirmamos en minutos."
+      },
+      {
+        "q": "¿El precio es fijo?",
+        "a": "Sí. El precio publicado de una ruta no cambia e incluye peajes y espera."
+      },
+      {
+        "q": "¿Y si mi vuelo se retrasa?",
+        "a": "Seguimos la hora real de aterrizaje y nos ajustamos, sin cargo extra."
+      },
+      {
+        "q": "¿Puedo cancelar o cambiar?",
+        "a": "Se puede cambiar o cancelar antes de la recogida. Escríbanos por WhatsApp."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contacto",
+    "body": "El equipo de reservas está disponible 24 horas. Escríbanos por WhatsApp o llame y confirmamos coche y hora.",
+    "phone": "Teléfono",
+    "whatsapp": "WhatsApp",
+    "email": "Correo",
+    "hours": "Horario",
+    "address": "Ubicación",
+    "cta": "Reservar por WhatsApp"
+  },
+  "trust": {
+    "licence": "Número de licencia",
+    "years": "Años de servicio",
+    "rating": "Valoración de clientes",
+    "empty": "Se añade tras verificarse"
+  },
+  "footer": {
+    "blurb": "Traslados privados entre el aeropuerto de Yeda, La Meca y Medina, con precios publicados y conductores profesionales.",
+    "links": "Enlaces",
+    "services": "Servicios",
+    "contact": "Contacto",
+    "rights": "Todos los derechos reservados",
+    "legal": "Privacidad y condiciones",
+    "vat": "Número de IVA"
+  },
+  "legal": {
+    "title": "Privacidad y condiciones",
+    "privacyTitle": "Privacidad",
+    "privacy": "Recogemos los datos de reserva (nombre, teléfono, detalles del viaje) solo para organizar el traslado y contactarle. No vendemos sus datos.",
+    "termsTitle": "Condiciones",
+    "terms": "Los precios publicados son por trayecto sencillo e incluyen peajes. El conductor llega a la hora acordada; el cliente debe avisar de cualquier cambio antes del viaje. Se aplica la legislación saudí.",
+    "note": "Texto provisional — revíselo con un asesor legal antes de publicar."
+  },
+  "ui": {
+    "lang": "Idioma",
+    "menu": "Menú",
+    "close": "Cerrar",
+    "skip": "Ir al contenido",
+    "km": "km",
+    "min": "min",
+    "sar": "SAR",
+    "people": "pasajeros",
+    "prev": "Anterior",
+    "next": "Siguiente"
+  },
+  "stats": {
+    "classes": "Clases de vehículo",
+    "languages": "Idiomas"
+  }
+}

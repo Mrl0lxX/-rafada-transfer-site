@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "title": "Rafada | Transfert Aéroport de Djeddah – La Mecque",
+    "description": "Transferts privés entre l'aéroport de Djeddah, La Mecque et Médine. Réservation rapide par WhatsApp, chauffeurs professionnels, prix affichés."
+  },
+  "nav": {
+    "service": "Service",
+    "fleet": "Flotte",
+    "prices": "Tarifs",
+    "reviews": "Avis",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "cta": {
+    "book": "Réserver",
+    "whatsapp": "WhatsApp",
+    "call": "Appeler",
+    "viewPrices": "Voir les tarifs"
+  },
+  "hero": {
+    "eyebrow": "Transport des pèlerins — Djeddah · La Mecque · Médine",
+    "title": "De l'aéroport de Djeddah à La Mecque,",
+    "accent": "avec le confort que votre voyage mérite",
+    "sub": "Une voiture privée et un chauffeur qui vous attend à l'arrivée, des prix annoncés d'avance et une réservation en une minute.",
+    "chips": [
+      "Accueil dans le terminal",
+      "Prix fixe annoncé",
+      "Service 24 h/24"
+    ]
+  },
+  "form": {
+    "title": "Réservez en une minute",
+    "route": "Trajet",
+    "date": "Date",
+    "time": "Heure",
+    "passengers": "Passagers",
+    "vehicle": "Véhicule",
+    "name": "Nom",
+    "phone": "Téléphone mobile",
+    "submit": "Envoyer par WhatsApp",
+    "estimate": "Prix estimé",
+    "pending": "Confirmé au contact",
+    "errRequired": "Ce champ est obligatoire",
+    "errPhone": "Saisissez un numéro valide",
+    "sent": "Votre message de réservation est prêt dans WhatsApp. Envoyez-le, nous confirmerons l'heure.",
+    "sentHint": "WhatsApp ne s'ouvre pas ? Touchez ici.",
+    "disclaimer": "Aucun paiement n'est demandé sur ce site. La confirmation se fait avec l'équipe."
+  },
+  "service": {
+    "title": "Transferts entre Djeddah et La Mecque",
+    "body": "L'axe aéroport Roi-Abdulaziz – La Mecque est notre service principal. Votre voiture attend à l'arrivée, le chauffeur suit votre vol et vous accueille par votre nom.",
+    "bullets": [
+      "Suivi du vol et accueil adapté en cas de retard",
+      "Accueil avec pancarte nominative dans le terminal",
+      "60 minutes d'attente offertes après l'atterrissage"
+    ],
+    "from": "Aéroport Roi-Abdulaziz (JED)",
+    "to": "La Mecque",
+    "distance": "Distance",
+    "duration": "Durée",
+    "price": "À partir de",
+    "cta": "Réserver ce trajet"
+  },
+  "features": {
+    "title": "Pourquoi Rafada",
+    "sub": "Les petits détails qui changent un long voyage.",
+    "items": [
+      {
+        "t": "Chauffeurs professionnels",
+        "b": "Ils connaissent les routes et les lieux saints, et parlent arabe et anglais."
+      },
+      {
+        "t": "Prix annoncés",
+        "b": "Le prix affiché est celui que vous payez, péages compris."
+      },
+      {
+        "t": "Flotte récente",
+        "b": "Voitures propres et climatisées, sièges enfants sur demande."
+      },
+      {
+        "t": "Assistance 24 h/24",
+        "b": "Une équipe qui répond sur WhatsApp, avant et pendant le trajet."
+      }
+    ]
+  },
+  "fleet": {
+    "title": "Choisissez votre voiture",
+    "sub": "Cinq classes pour les voyageurs seuls, les familles et les groupes.",
+    "seats": "places",
+    "bags": "bagages",
+    "from": "À partir de",
+    "choose": "Choisir cette voiture",
+    "popular": "Le plus réservé",
+    "pending": "Confirmé à la réservation"
+  },
+  "vehicles": {
+    "astaria": {
+      "name": "Grande famille",
+      "model": "Toyota Staria"
+    },
+    "family": {
+      "name": "Famille",
+      "model": "Hyundai H1"
+    },
+    "hiace": {
+      "name": "Van de groupe",
+      "model": "Toyota Hiace"
+    },
+    "sedan": {
+      "name": "Berline",
+      "model": "Toyota Camry"
+    },
+    "luxury": {
+      "name": "Luxe",
+      "model": "Ford Torres"
+    }
+  },
+  "routes": {
+    "jeddah_makkah": "Aéroport de Djeddah – La Mecque",
+    "makkah_jeddah": "La Mecque – Aéroport de Djeddah",
+    "jeddah_madinah": "Aéroport de Djeddah – Médine",
+    "makkah_madinah": "La Mecque – Médine",
+    "jeddah_taif": "Djeddah et Taïf"
+  },
+  "prices": {
+    "title": "Tarifs",
+    "sub": "Par trajet, péages et attente à l'aéroport inclus.",
+    "note": "Prix en riyals saoudiens. Les trajets sans tarif sont chiffrés sur demande.",
+    "route": "Trajet",
+    "vehicle": "Classe de véhicule",
+    "price": "Tarif",
+    "pending": "Confirmé au contact",
+    "todo": "Tarif en cours de mise à jour"
+  },
+  "reviews": {
+    "title": "Avis des voyageurs",
+    "sub": "De vrais avis, publiés avec l'accord de leur auteur.",
+    "sampleTag": "Exemple — à remplacer par un avis réel",
+    "quote": "Emplacement réservé à un véritable avis : le trajet, la ponctualité et le confort de la voiture.",
+    "name": "Nom du voyageur"
+  },
+  "faq": {
+    "title": "Questions",
+    "sub": "Ce que l'on nous demande le plus avant de réserver.",
+    "items": [
+      {
+        "q": "Comment réserver ?",
+        "a": "Choisissez le trajet et la date puis envoyez le formulaire, ou écrivez-nous sur WhatsApp. Confirmation en quelques minutes."
+      },
+      {
+        "q": "Le prix est-il fixe ?",
+        "a": "Oui. Le tarif annoncé pour un trajet ne change pas et comprend les péages et l'attente."
+      },
+      {
+        "q": "Et si mon vol est retardé ?",
+        "a": "Nous suivons l'heure d'atterrissage réelle et nous adaptons, sans supplément."
+      },
+      {
+        "q": "Puis-je annuler ou modifier ?",
+        "a": "Modification et annulation possibles avant la prise en charge. Écrivez-nous sur WhatsApp."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "body": "L'équipe de réservation est joignable 24 h/24. Écrivez-nous sur WhatsApp ou appelez, nous confirmons la voiture et l'heure.",
+    "phone": "Téléphone",
+    "whatsapp": "WhatsApp",
+    "email": "E-mail",
+    "hours": "Horaires",
+    "address": "Adresse",
+    "cta": "Réserver sur WhatsApp"
+  },
+  "trust": {
+    "licence": "Numéro de licence",
+    "years": "Années de service",
+    "rating": "Note des voyageurs",
+    "empty": "Ajouté après vérification"
+  },
+  "footer": {
+    "blurb": "Transferts privés entre l'aéroport de Djeddah, La Mecque et Médine, avec prix affichés et chauffeurs professionnels.",
+    "links": "Liens",
+    "services": "Services",
+    "contact": "Contact",
+    "rights": "Tous droits réservés",
+    "legal": "Confidentialité et conditions",
+    "vat": "Numéro de TVA"
+  },
+  "legal": {
+    "title": "Confidentialité et conditions",
+    "privacyTitle": "Confidentialité",
+    "privacy": "Nous collectons les données de réservation (nom, téléphone, détails du trajet) uniquement pour organiser le transfert et vous contacter. Nous ne vendons pas vos données.",
+    "termsTitle": "Conditions",
+    "terms": "Les tarifs affichés valent pour un trajet simple et comprennent les péages. Le chauffeur respecte l'heure convenue ; le client signale tout changement avant le départ. Le droit saoudien s'applique.",
+    "note": "Texte provisoire — à faire relire par un conseil juridique avant publication."
+  },
+  "ui": {
+    "lang": "Langue",
+    "menu": "Menu",
+    "close": "Fermer",
+    "skip": "Aller au contenu",
+    "km": "km",
+    "min": "min",
+    "sar": "SAR",
+    "people": "passagers",
+    "prev": "Précédent",
+    "next": "Suivant"
+  },
+  "stats": {
+    "classes": "Classes de véhicule",
+    "languages": "Langues"
+  }
+}

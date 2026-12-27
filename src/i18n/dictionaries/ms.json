@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "title": "Rafada | Pemindahan Lapangan Terbang Jeddah ke Makkah",
+    "description": "Pemindahan peribadi antara Lapangan Terbang Jeddah, Makkah dan Madinah. Tempahan pantas melalui WhatsApp, pemandu profesional, harga dipaparkan."
+  },
+  "nav": {
+    "service": "Perkhidmatan",
+    "fleet": "Kenderaan",
+    "prices": "Harga",
+    "reviews": "Ulasan",
+    "faq": "Soalan",
+    "contact": "Hubungi"
+  },
+  "cta": {
+    "book": "Tempah perjalanan",
+    "whatsapp": "WhatsApp",
+    "call": "Hubungi",
+    "viewPrices": "Lihat harga"
+  },
+  "hero": {
+    "eyebrow": "Pengangkutan jemaah — Jeddah · Makkah · Madinah",
+    "title": "Dari Lapangan Terbang Jeddah ke Makkah,",
+    "accent": "dengan keselesaan yang layak untuk perjalanan anda",
+    "sub": "Kereta peribadi dan pemandu menunggu di pintu ketibaan, harga dipaparkan awal, dan tempahan hanya seminit.",
+    "chips": [
+      "Sambutan di dalam terminal",
+      "Harga tetap dipaparkan",
+      "Perkhidmatan 24 jam"
+    ]
+  },
+  "form": {
+    "title": "Tempah dalam seminit",
+    "route": "Laluan",
+    "date": "Tarikh",
+    "time": "Masa",
+    "passengers": "Penumpang",
+    "vehicle": "Kenderaan",
+    "name": "Nama",
+    "phone": "Nombor telefon",
+    "submit": "Hantar tempahan melalui WhatsApp",
+    "estimate": "Anggaran harga",
+    "pending": "Disahkan semasa dihubungi",
+    "errRequired": "Ruang ini diperlukan",
+    "errPhone": "Masukkan nombor telefon yang sah",
+    "sent": "Mesej tempahan anda sedia di WhatsApp. Hantarkannya dan kami akan mengesahkan masa jemputan.",
+    "sentHint": "WhatsApp tidak terbuka? Tekan di sini.",
+    "disclaimer": "Tiada pembayaran di laman ini. Pengesahan dibuat bersama pasukan tempahan."
+  },
+  "service": {
+    "title": "Perkhidmatan antara Jeddah dan Makkah",
+    "body": "Laluan Lapangan Terbang King Abdulaziz ke Makkah ialah perkhidmatan utama kami. Kereta anda menunggu di ketibaan, pemandu memantau penerbangan dan menyambut anda dengan nama.",
+    "bullets": [
+      "Pemantauan penerbangan dan penyesuaian jika lewat",
+      "Sambutan dengan papan nama di terminal ketibaan",
+      "60 minit menunggu percuma selepas mendarat"
+    ],
+    "from": "Lapangan Terbang King Abdulaziz (JED)",
+    "to": "Makkah",
+    "distance": "Jarak",
+    "duration": "Tempoh",
+    "price": "Mula dari",
+    "cta": "Tempah laluan ini"
+  },
+  "features": {
+    "title": "Mengapa Rafada",
+    "sub": "Butiran kecil yang memberi makna pada perjalanan jauh.",
+    "items": [
+      {
+        "t": "Pemandu profesional",
+        "b": "Kenal jalan dan tempat suci, bertutur Arab dan Inggeris."
+      },
+      {
+        "t": "Harga dipaparkan",
+        "b": "Harga yang anda lihat ialah yang anda bayar, termasuk tol."
+      },
+      {
+        "t": "Kenderaan moden",
+        "b": "Kereta bersih dan berhawa dingin, kerusi kanak-kanak atas permintaan."
+      },
+      {
+        "t": "Sokongan 24 jam",
+        "b": "Pasukan tempahan menjawab di WhatsApp sebelum dan sepanjang perjalanan."
+      }
+    ]
+  },
+  "fleet": {
+    "title": "Pilih kereta anda",
+    "sub": "Lima kelas untuk perjalanan sendiri, keluarga dan kumpulan.",
+    "seats": "tempat duduk",
+    "bags": "beg",
+    "from": "Mula dari",
+    "choose": "Pilih kereta ini",
+    "popular": "Paling ditempah",
+    "pending": "Disahkan semasa tempahan"
+  },
+  "vehicles": {
+    "astaria": {
+      "name": "Keluarga besar",
+      "model": "Toyota Staria"
+    },
+    "family": {
+      "name": "Keluarga",
+      "model": "Hyundai H1"
+    },
+    "hiace": {
+      "name": "Van kumpulan",
+      "model": "Toyota Hiace"
+    },
+    "sedan": {
+      "name": "Sedan",
+      "model": "Toyota Camry"
+    },
+    "luxury": {
+      "name": "Mewah",
+      "model": "Ford Torres"
+    }
+  },
+  "routes": {
+    "jeddah_makkah": "Lapangan Terbang Jeddah ke Makkah",
+    "makkah_jeddah": "Makkah ke Lapangan Terbang Jeddah",
+    "jeddah_madinah": "Lapangan Terbang Jeddah ke Madinah",
+    "makkah_madinah": "Makkah ke Madinah",
+    "jeddah_taif": "Jeddah dan Taif"
+  },
+  "prices": {
+    "title": "Harga",
+    "sub": "Setiap perjalanan, termasuk tol dan masa menunggu di lapangan terbang.",
+    "note": "Harga dalam riyal Saudi. Laluan tanpa harga disebut semasa dihubungi.",
+    "route": "Laluan",
+    "vehicle": "Kelas kenderaan",
+    "price": "Harga",
+    "pending": "Disahkan semasa dihubungi",
+    "todo": "Harga sedang dikemas kini"
+  },
+  "reviews": {
+    "title": "Kata tetamu",
+    "sub": "Ulasan sebenar, dipaparkan dengan izin tetamu.",
+    "sampleTag": "Contoh — ganti dengan ulasan sebenar",
+    "quote": "Ruang untuk ulasan tetamu sebenar: perjalanan, ketepatan masa dan keselesaan kereta.",
+    "name": "Nama tetamu"
+  },
+  "faq": {
+    "title": "Soalan",
+    "sub": "Yang paling kerap ditanya sebelum menempah.",
+    "items": [
+      {
+        "q": "Bagaimana saya menempah?",
+        "a": "Pilih laluan dan tarikh lalu hantar borang, atau hubungi kami di WhatsApp. Pengesahan dalam beberapa minit."
+      },
+      {
+        "q": "Adakah harga tetap?",
+        "a": "Ya. Harga laluan yang dipaparkan tidak berubah dan termasuk tol serta masa menunggu."
+      },
+      {
+        "q": "Bagaimana jika penerbangan saya lewat?",
+        "a": "Kami memantau waktu mendarat sebenar dan menyesuaikan, tanpa caj tambahan."
+      },
+      {
+        "q": "Boleh saya batalkan atau ubah?",
+        "a": "Perubahan dan pembatalan tersedia sebelum jemputan. Hubungi kami di WhatsApp."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Hubungi",
+    "body": "Pasukan tempahan tersedia 24 jam. Hubungi kami di WhatsApp atau telefon, kami akan mengesahkan kereta dan masanya.",
+    "phone": "Telefon",
+    "whatsapp": "WhatsApp",
+    "email": "E-mel",
+    "hours": "Waktu perkhidmatan",
+    "address": "Lokasi",
+    "cta": "Tempah melalui WhatsApp"
+  },
+  "trust": {
+    "licence": "Nombor lesen",
+    "years": "Tahun perkhidmatan",
+    "rating": "Penilaian tetamu",
+    "empty": "Ditambah selepas disahkan"
+  },
+  "footer": {
+    "blurb": "Pemindahan peribadi antara Lapangan Terbang Jeddah, Makkah dan Madinah, dengan harga dipaparkan dan pemandu profesional.",
+    "links": "Pautan",
+    "services": "Perkhidmatan",
+    "contact": "Hubungi",
+    "rights": "Hak cipta terpelihara",
+    "legal": "Privasi dan syarat",
+    "vat": "Nombor VAT"
+  },
+  "legal": {
+    "title": "Privasi dan syarat",
+    "privacyTitle": "Privasi",
+    "privacy": "Kami mengumpul butiran tempahan (nama, nombor telefon, butiran perjalanan) hanya untuk menguruskan pemindahan dan menghubungi anda. Kami tidak menjual data anda.",
+    "termsTitle": "Syarat",
+    "terms": "Harga yang dipaparkan ialah untuk sekali perjalanan dan termasuk tol. Pemandu hadir pada masa yang dipersetujui; tetamu perlu memaklumkan sebarang perubahan sebelum perjalanan. Undang-undang Arab Saudi terpakai.",
+    "note": "Teks draf — minta penasihat undang-undang menyemaknya sebelum dilancarkan."
+  },
+  "ui": {
+    "lang": "Bahasa",
+    "menu": "Menu",
+    "close": "Tutup",
+    "skip": "Langkau ke kandungan",
+    "km": "km",
+    "min": "min",
+    "sar": "SAR",
+    "people": "penumpang",
+    "prev": "Sebelum",
+    "next": "Seterusnya"
+  },
+  "stats": {
+    "classes": "Kelas kenderaan",
+    "languages": "Bahasa"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "title": "Rafada | Jeddah Airport to Makkah Transfers",
+    "description": "Private transfers between Jeddah Airport, Makkah and Madinah. Fast WhatsApp booking, professional drivers, published prices."
+  },
+  "nav": {
+    "service": "Service",
+    "fleet": "Fleet",
+    "prices": "Prices",
+    "reviews": "Reviews",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "cta": {
+    "book": "Book your ride",
+    "whatsapp": "WhatsApp",
+    "call": "Call",
+    "viewPrices": "See prices"
+  },
+  "hero": {
+    "eyebrow": "Pilgrim transport — Jeddah · Makkah · Madinah",
+    "title": "From Jeddah Airport to Makkah,",
+    "accent": "in the comfort your journey deserves",
+    "sub": "A private car and a driver waiting at arrivals, with prices published up front and a booking that takes a minute.",
+    "chips": [
+      "Meet and greet inside arrivals",
+      "Fixed published prices",
+      "Service around the clock"
+    ]
+  },
+  "form": {
+    "title": "Book in a minute",
+    "route": "Route",
+    "date": "Date",
+    "time": "Time",
+    "passengers": "Passengers",
+    "vehicle": "Vehicle",
+    "name": "Name",
+    "phone": "Mobile number",
+    "submit": "Send booking on WhatsApp",
+    "estimate": "Estimated price",
+    "pending": "Confirmed on contact",
+    "errRequired": "This field is required",
+    "errPhone": "Enter a valid mobile number",
+    "sent": "Your booking message is ready in WhatsApp. Send it and we will confirm your pickup.",
+    "sentHint": "WhatsApp did not open? Tap here.",
+    "disclaimer": "No payment is taken on this site. Confirmation happens with the booking team."
+  },
+  "service": {
+    "title": "Transfers between Jeddah and Makkah",
+    "body": "King Abdulaziz Airport to Makkah is our core route. Your car is waiting at arrivals, and the driver tracks your flight and greets you by name.",
+    "bullets": [
+      "Flight tracking and pickup adjusted for delays",
+      "Meet and greet with a name board inside arrivals",
+      "60 minutes of free waiting after landing"
+    ],
+    "from": "King Abdulaziz Airport (JED)",
+    "to": "Makkah",
+    "distance": "Distance",
+    "duration": "Duration",
+    "price": "From",
+    "cta": "Book this route"
+  },
+  "features": {
+    "title": "Why Rafada",
+    "sub": "Small details that make the difference on a long trip.",
+    "items": [
+      {
+        "t": "Professional drivers",
+        "b": "Drivers who know the roads and the holy sites, and speak Arabic and English."
+      },
+      {
+        "t": "Published prices",
+        "b": "The price you see is what you pay, road tolls included."
+      },
+      {
+        "t": "A modern fleet",
+        "b": "Clean, air-conditioned cars with child seats on request."
+      },
+      {
+        "t": "Support around the clock",
+        "b": "A booking team that answers on WhatsApp, before and during your trip."
+      }
+    ]
+  },
+  "fleet": {
+    "title": "Choose your car",
+    "sub": "Five classes covering solo travellers, families and groups.",
+    "seats": "seats",
+    "bags": "bags",
+    "from": "From",
+    "choose": "Choose this car",
+    "popular": "Most booked",
+    "pending": "Confirmed on booking"
+  },
+  "vehicles": {
+    "astaria": {
+      "name": "Large family",
+      "model": "Toyota Staria"
+    },
+    "family": {
+      "name": "Family",
+      "model": "Hyundai H1"
+    },
+    "hiace": {
+      "name": "Group van",
+      "model": "Toyota Hiace"
+    },
+    "sedan": {
+      "name": "Sedan",
+      "model": "Toyota Camry"
+    },
+    "luxury": {
+      "name": "Luxury",
+      "model": "Ford Torres"
+    }
+  },
+  "routes": {
+    "jeddah_makkah": "Jeddah Airport to Makkah",
+    "makkah_jeddah": "Makkah to Jeddah Airport",
+    "jeddah_madinah": "Jeddah Airport to Madinah",
+    "makkah_madinah": "Makkah to Madinah",
+    "jeddah_taif": "Jeddah and Taif"
+  },
+  "prices": {
+    "title": "Prices",
+    "sub": "Per trip, road tolls and airport waiting included.",
+    "note": "Prices in Saudi riyals. Routes without a price are quoted on contact.",
+    "route": "Route",
+    "vehicle": "Vehicle class",
+    "price": "Price",
+    "pending": "Confirmed on contact",
+    "todo": "Price being updated"
+  },
+  "reviews": {
+    "title": "What guests say",
+    "sub": "Real reviews, published with the guest's permission.",
+    "sampleTag": "Sample placeholder — replace with a real review",
+    "quote": "Space reserved for a real guest review: the trip, punctuality and the comfort of the car.",
+    "name": "Guest name"
+  },
+  "faq": {
+    "title": "Questions",
+    "sub": "What travellers ask most before booking.",
+    "items": [
+      {
+        "q": "How do I book?",
+        "a": "Choose your route and date and send the form, or message us on WhatsApp. We confirm within minutes."
+      },
+      {
+        "q": "Is the price fixed?",
+        "a": "Yes. The published price for a route does not change, and it includes road tolls and airport waiting."
+      },
+      {
+        "q": "What if my flight is delayed?",
+        "a": "We track the actual landing time and move accordingly, at no extra charge."
+      },
+      {
+        "q": "Can I cancel or change?",
+        "a": "Changes and cancellations are available before pickup. Message us on WhatsApp and we will sort it."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "body": "The booking team is available around the clock. Message us on WhatsApp or call, and we will confirm your car and time.",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "hours": "Hours",
+    "address": "Location",
+    "cta": "Book on WhatsApp"
+  },
+  "trust": {
+    "licence": "Licence number",
+    "years": "Years of service",
+    "rating": "Guest rating",
+    "empty": "Added once verified"
+  },
+  "footer": {
+    "blurb": "Private transfers between Jeddah Airport, Makkah and Madinah, with published prices and professional drivers.",
+    "links": "Links",
+    "services": "Services",
+    "contact": "Contact",
+    "rights": "All rights reserved",
+    "legal": "Privacy and terms",
+    "vat": "VAT number"
+  },
+  "legal": {
+    "title": "Privacy and terms",
+    "privacyTitle": "Privacy",
+    "privacy": "We collect booking details (name, mobile number, trip details) only to arrange your transfer and contact you. We do not sell your data or share it with third parties for marketing.",
+    "termsTitle": "Terms",
+    "terms": "Published prices are per one-way trip and include road tolls. The driver keeps the agreed pickup time; guests should tell us about any change before the trip. Saudi Arabian law applies.",
+    "note": "Draft text — have it reviewed by a legal adviser before launch."
+  },
+  "ui": {
+    "lang": "Language",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "km": "km",
+    "min": "min",
+    "sar": "SAR",
+    "people": "passengers",
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "stats": {
+    "classes": "Vehicle classes",
+    "languages": "Languages"
+  }
+}
