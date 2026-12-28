@@ -1,0 +1,7 @@
+:HL["/-rafada-transfer-site/_next/static/chunks/0zal-rfvo5xwk.css","style"]
+:HL["/-rafada-transfer-site/fonts/ibm-plex-sans-arabic-arabic-400.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/-rafada-transfer-site/fonts/ibm-plex-sans-arabic-arabic-600.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"legal","h":64,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"ne","s":[]},"h":48,"c":"$Q2"}]]
+0:{"b":"k94w5CnBe_90AwE8ovWkH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
