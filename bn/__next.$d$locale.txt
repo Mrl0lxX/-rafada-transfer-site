@@ -15,7 +15,7 @@ a:I[2971,["$9"],"Header"]
 f:"/-rafada-transfer-site/_next/static/chunks/0-8m_o3stkl6u.js"
 10:I[22016,["$9","$f"],""]
 b:["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"id":"main","className":"container-page flex min-h-[60vh] flex-col items-center justify-center py-20 text-center","children":[["$","p",null,{"className":"text-6xl font-semibold text-brand-800","children":"404"}],["$","p",null,{"className":"mt-4 text-lg text-ink","children":"هذه الصفحة غير موجودة · Page not found"}],["$","$L10",null,{"href":"/ar","className":"mt-8 inline-flex h-12 items-center rounded-xl bg-brand-800 px-5 font-semibold text-white hover:bg-brand-700","children":"العودة للرئيسية"}]]}],[]]}]
-c:["$","a",null,{"href":"https://wa.me/201030634965","className":"sr-only","children":"হোয়াটসঅ্যাপ"}]
+c:["$","a",null,{"href":"https://wa.me/966560057108","className":"sr-only","children":"হোয়াটসঅ্যাপ"}]
 7:300
 e:true
 7:C
