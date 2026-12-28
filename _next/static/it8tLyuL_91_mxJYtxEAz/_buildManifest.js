@@ -5,7 +5,7 @@ self.__BUILD_MANIFEST = {
     "fallback": []
   },
   "sortedPages": [
-    "/-rafada-transfer-site/_app",
-    "/-rafada-transfer-site/_error"
+    "/_app",
+    "/_error"
   ]
 };self.__BUILD_MANIFEST_CB && self.__BUILD_MANIFEST_CB()

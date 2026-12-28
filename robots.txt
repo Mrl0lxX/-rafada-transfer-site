@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://mrl0lxx.github.io/-rafada-transfer-site/sitemap.xml
