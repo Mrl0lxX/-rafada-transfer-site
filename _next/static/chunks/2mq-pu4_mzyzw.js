@@ -138,10 +138,212 @@
     container.replaceChild(wrap, grid);
   }
 
+  /* ---- Rafada: sample reviews + image credits (post-hydration, idempotent) ---- */
+  var REVIEWS = [
+    { lang: "العربية", name: "ياسر · مطار جدة ← مكة", text: "الحجز خلص في دقيقتين على واتساب، والسائق كان مستني في صالة الوصول بلوحة عليها اسمي. الطريق لمكة أخد ساعة وربع، والعربية نظيفة والتكييف ممتاز." },
+    { lang: "English", name: "Sarah · Makkah → Madinah", text: "Late-night transfer from Makkah to Madinah and the driver was ten minutes early. Smooth highway drive, spotless van, and the price was exactly the one quoted on the site." },
+    { lang: "اردو", name: "عمران · عمرہ گروپ، جدہ", text: "ہم نو افراد کا عمرہ گروپ تھا اور سامان کے لیے کافی جگہ تھی۔ ڈرائیور نے ہر مقام پر پورا وقت دیا اور کوئی اضافی کرایہ نہیں لیا۔" },
+    { lang: "Bahasa Indonesia", name: "Aisyah · Jeddah → Taif", text: "Perjalanan ke Taif lewat jalan pegunungan, sopirnya sabar dan tahu jalan alternatif saat macet. Mobil bersih, dingin, dan harga sesuai yang tertera di situs." },
+    { lang: "Français", name: "Karim · Famille, Jeddah → Makkah", text: "Voyage en famille avec six valises : le chauffeur a tout installé dans le coffre sans supplément. Sièges confortables, conduite prudente, arrivée à l'heure." },
+    { lang: "Türkçe", name: "Elif · VIP havalimanı karşılama, Jeddah", text: "VIP karşılama: uçuşumuz rötar yaptı, sürücü ek ücret almadan bekledi. Araç kapıda hazırdı, içinde soğuk su vardı." }
+  ];
+
+  var SUBS = {
+    ar: "نماذج لآراء توضيحية بست لغات — تُستبدل بآراء العملاء الحقيقية بعد موافقتهم.",
+    en: "Sample reviews in six languages — to be replaced with real customer reviews, with their permission.",
+    ur: "چھ زبانوں میں نمونہ تاثرات — بعد میں گاہک کی اجازت سے اصل تاثرات سے بدلے جائیں گے۔",
+    id: "Contoh ulasan dalam enam bahasa — akan diganti dengan ulasan pelanggan asli setelah izin mereka.",
+    ms: "Contoh ulasan dalam enam bahasa — akan diganti dengan ulasan pelanggan sebenar dengan izin mereka.",
+    tr: "Altı dilde örnek yorumlar — müşterinin izniyle gerçek yorumlarla değiştirilecektir.",
+    bn: "ছয় ভাষায় নমুনা মতামত — অনুমতি নিয়ে প্রকৃত গ্রাহক মতামত দিয়ে প্রতিস্থাপিত হবে।",
+    fr: "Avis d'exemple en six langues — à remplacer par de vrais avis clients, avec leur accord.",
+    hi: "छह भाषाओं में नमूना समीक्षाएँ — अनुमति के साथ असली ग्राहक समीक्षाओं से बदली जाएँगी।",
+    ru: "Примеры отзывов на шести языках — заменяются настоящими отзывами гостей с их согласия.",
+    fa: "نمونه نظرها به شش زبان — با نظر واقعی مشتریان و با اجازه آنان جایگزین می‌شود.",
+    fil: "Mga halimbawang review sa anim na wika — papalitan ng tunay na review ng bisita kapag may pahintulot.",
+    ne: "छ भाषामा नमुना प्रतिक्रिया — ग्राहकको अनुमतिसहित वास्तविक प्रतिक्रियाले बदलिनेछ।",
+    es: "Opiniones de ejemplo en seis idiomas — se sustituirán por opiniones reales con permiso del cliente.",
+    de: "Beispielbewertungen in sechs Sprachen — werden mit Erlaubnis der Gäste durch echte Bewertungen ersetzt.",
+    zh: "六种语言的示例评价 — 将在获得客人同意后替换为真实评价。"
+  };
+
+  var CREDITS = {
+    ar: { title: "حقوق الصور", intro: "صور السيارات التالية من ويكيميديا كومنز، بترخيص CC BY-SA 4.0:" },
+    en: { title: "Image credits", intro: "The following vehicle photos are from Wikimedia Commons, licensed CC BY-SA 4.0:" },
+    ur: { title: "تصاویر کے حقوق", intro: "درج ذیل گاڑیوں کی تصاویر وکیمیڈیا کامنز سے ہیں، CC BY-SA 4.0 لائسنس کے تحت:" },
+    id: { title: "Kredit gambar", intro: "Foto kendaraan berikut berasal dari Wikimedia Commons, lisensi CC BY-SA 4.0:" },
+    ms: { title: "Kredit imej", intro: "Foto kenderaan berikut adalah dari Wikimedia Commons, lesen CC BY-SA 4.0:" },
+    tr: { title: "Görsel kaynakları", intro: "Aşağıdaki araç fotoğrafları Wikimedia Commons'tan alınmıştır, CC BY-SA 4.0 lisansı:" },
+    bn: { title: "ছবির স্বত্ব", intro: "নিচের গাড়ির ছবিগুলো উইকিমিডিয়া কমন্স থেকে, CC BY-SA 4.0 লাইসেন্সে:" },
+    fr: { title: "Crédits photo", intro: "Les photos de véhicules ci-dessous proviennent de Wikimedia Commons, sous licence CC BY-SA 4.0 :" },
+    hi: { title: "चित्र श्रेय", intro: "नीचे दी गई वाहन तस्वीरें विकिमीडिया कॉमन्स से हैं, CC BY-SA 4.0 लाइसेंस के अंतर्गत:" },
+    ru: { title: "Источники фото", intro: "Фотографии автомобилей ниже — с Wikimedia Commons, лицензия CC BY-SA 4.0:" },
+    fa: { title: "حقوق تصاویر", intro: "تصاویر خودروهای زیر از ویکی‌مدیا کامنز و با مجوز CC BY-SA 4.0 است:" },
+    fil: { title: "Kredito sa larawan", intro: "Ang mga larawan ng sasakyan sa ibaba ay mula sa Wikimedia Commons, lisensiyang CC BY-SA 4.0:" },
+    ne: { title: "तस्बिर श्रेय", intro: "तलका सवारीका तस्बिरहरू विकिमिडिया कमन्सबाट, CC BY-SA 4.0 इजाजतपत्र अन्तर्गत:" },
+    es: { title: "Créditos de imagen", intro: "Las fotos de vehículos siguientes son de Wikimedia Commons, con licencia CC BY-SA 4.0:" },
+    de: { title: "Bildnachweis", intro: "Die folgenden Fahrzeugfotos stammen von Wikimedia Commons, Lizenz CC BY-SA 4.0:" },
+    zh: { title: "图片来源", intro: "以下车辆照片来自维基共享资源，采用 CC BY-SA 4.0 许可：" }
+  };
+
+  var CREDIT_ITEMS = [
+    { label: "Mercedes-Benz E-Class", author: "Alexander-93", url: "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1841.jpg" },
+    { label: "Toyota Coaster", author: "LN9267", url: "https://commons.wikimedia.org/wiki/File:DBAY75_DBTSL_6_15-04-2014.jpg" },
+    { label: "Mercedes-Benz Tourismo", author: "Bene Riobó", url: "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Tourismo_E_15_RHD_en_Norrk%C3%B6ping.jpg" }
+  ];
+
+
+  /* ---- Rafada: price-table corrections (post-hydration, idempotent) ---- */
+  var ROW1 = {
+    ar: "مطار جدة ← مكة (توصيل إلى الحرم)",
+    en: "Jeddah Airport to Makkah (Haram drop-off)",
+    ur: "جدہ ایئرپورٹ سے مکہ (حرم تک)",
+    id: "Bandara Jeddah ke Makkah (antar ke Haram)",
+    ms: "Lapangan Terbang Jeddah ke Makkah (hantar ke Haram)",
+    tr: "Cidde Havalimanı – Mekke (Harem'e bırakış)",
+    bn: "জেদ্দা বিমানবন্দর থেকে মক্কা (হারাম পর্যন্ত)",
+    fr: "Aéroport de Djeddah – La Mecque (dépôt au Haram)",
+    hi: "जेद्दा एयरपोर्ट से मक्का (हरम तक)",
+    ru: "Аэропорт Джидды — Мекка (до Харама)",
+    fa: "فرودگاه جده به مکه (تا حرم)",
+    fil: "Jeddah Airport papuntang Makkah (hatid sa Haram)",
+    ne: "जेद्दा एयरपोर्टदेखि मक्का (हरमसम्म)",
+    es: "Aeropuerto de Yeda a La Meca (hasta el Haram)",
+    de: "Flughafen Dschidda – Mekka (bis zum Haram)",
+    zh: "吉达机场至麦加（送至禁寺）"
+  };
+  var OLD_ROW1 = {
+    ar: "مطار جدة ← مكة", en: "Jeddah Airport to Makkah", ur: "جدہ ایئرپورٹ سے مکہ",
+    id: "Bandara Jeddah ke Makkah", ms: "Lapangan Terbang Jeddah ke Makkah",
+    tr: "Cidde Havalimanı – Mekke", bn: "জেদ্দা বিমানবন্দর থেকে মক্কা",
+    fr: "Aéroport de Djeddah – La Mecque", hi: "जेद्दा एयरपोर्ट से मक्का",
+    ru: "Аэропорт Джидды — Мекка", fa: "فرودگاه جده به مکه",
+    fil: "Jeddah Airport papuntang Makkah", ne: "जेद्दा एयरपोर्टदेखि मक्का",
+    es: "Aeropuerto de Yeda a La Meca", de: "Flughafen Dschidda – Mekka", zh: "吉达机场至麦加"
+  };
+  var TAIF_OLD = "238.01";
+  var TAIF_NEW = "424.39";
+
+  function buildPrices(locale) {
+    var sec = document.getElementById("prices");
+    if (!sec) return;
+    var newLabel = ROW1[locale] || ROW1.ar;
+    var oldLabel = OLD_ROW1[locale] || OLD_ROW1.ar;
+    var table = sec.querySelector("table");
+    if (table) {
+      var rows = table.querySelectorAll("tbody tr");
+      if (rows.length) {
+        var th = rows[0].querySelector("th");
+        if (th && th.textContent !== newLabel) th.textContent = newLabel;
+        var last = rows[rows.length - 1];
+        var num = last.querySelector("td span.nums");
+        if (num && num.firstChild && num.firstChild.nodeType === 3 && num.firstChild.nodeValue.indexOf(TAIF_OLD) !== -1) {
+          num.firstChild.nodeValue = num.firstChild.nodeValue.replace(TAIF_OLD, TAIF_NEW);
+        }
+      }
+    }
+    var opt = document.querySelector('select#route option[value="jeddah_makkah"]');
+    if (opt && opt.textContent !== newLabel) opt.textContent = newLabel;
+    /* keep the structured data in step with the visible table */
+    var lds = document.querySelectorAll('script[type="application/ld+json"]');
+    for (var i = 0; i < lds.length; i++) {
+      var t = lds[i].textContent;
+      if (t.indexOf(TAIF_OLD) === -1 && t.indexOf(oldLabel) === -1) continue;
+      lds[i].textContent = t.split(TAIF_OLD).join(TAIF_NEW).split(oldLabel).join(newLabel);
+    }
+  }
+
+  function buildReviews(locale) {
+    var section = document.getElementById("reviews");
+    if (!section) return;
+    var subText = SUBS[locale] || SUBS.ar;
+    var subEl = section.querySelector("p.text-base.text-muted");
+    if (subEl && subEl.textContent !== subText) subEl.textContent = subText;
+    var track = section.querySelector('[aria-roledescription="carousel"]');
+    if (!track) return;
+    if (track.getAttribute("data-rf") === "reviews") return;
+    if (!track.children.length) return;
+    var tpl = track.children[0].cloneNode(true);
+    var frag = document.createDocumentFragment();
+    for (var i = 0; i < REVIEWS.length; i++) {
+      var r = REVIEWS[i];
+      var card = tpl.cloneNode(true);
+      var bq = card.querySelector("blockquote");
+      if (bq) bq.textContent = r.text;
+      var fig = card.querySelector("figcaption");
+      if (fig) {
+        var nameEl = fig.querySelector("span.text-sm");
+        if (nameEl) nameEl.textContent = "— " + r.name;
+        var chip = document.createElement("span");
+        chip.className = "inline-flex items-center rounded-full border border-sand-200 bg-white px-2.5 py-1 text-[0.7rem] font-medium text-muted";
+        chip.textContent = r.lang;
+        var badge = fig.querySelector("span.rounded-full");
+        if (badge) fig.insertBefore(chip, badge); else fig.appendChild(chip);
+      }
+      frag.appendChild(card);
+    }
+    while (track.firstChild) track.removeChild(track.firstChild);
+    track.appendChild(frag);
+    track.setAttribute("data-rf", "reviews");
+    /* the arrows measure scrollWidth on mount, when there were 3 cards:
+       nudge the component to re-measure so they work across all six */
+    try {
+      window.dispatchEvent(new Event("resize"));
+      track.dispatchEvent(new Event("scroll"));
+    } catch (e) {}
+  }
+
+  function buildCredits(locale) {
+    if (window.location.pathname.indexOf("/legal") === -1) return;
+    var main = document.getElementById("main");
+    if (!main || main.querySelector('[data-rf="credits"]')) return;
+    var dict = CREDITS[locale] || CREDITS.ar;
+    var sec = document.createElement("section");
+    sec.className = "mt-10 border-t border-sand-200 pt-6";
+    sec.setAttribute("data-rf", "credits");
+    var h2 = document.createElement("h2");
+    h2.className = "text-xl font-semibold text-ink";
+    h2.textContent = dict.title;
+    var p = document.createElement("p");
+    p.className = "mt-3 text-[0.95rem] text-ink/80";
+    p.textContent = dict.intro;
+    var ul = document.createElement("ul");
+    ul.className = "mt-2 space-y-1 text-sm text-muted";
+    for (var i = 0; i < CREDIT_ITEMS.length; i++) {
+      var it = CREDIT_ITEMS[i];
+      var li = document.createElement("li");
+      var a = document.createElement("a");
+      a.href = it.url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.className = "underline decoration-dotted hover:text-ink";
+      a.textContent = it.label + " — " + it.author + " / Wikimedia Commons / CC BY-SA 4.0";
+      li.appendChild(a);
+      ul.appendChild(li);
+    }
+    var p2 = document.createElement("p");
+    p2.className = "mt-2 text-xs text-muted";
+    var lic = document.createElement("a");
+    lic.href = "https://creativecommons.org/licenses/by-sa/4.0/";
+    lic.target = "_blank";
+    lic.rel = "noopener noreferrer";
+    lic.className = "underline decoration-dotted hover:text-ink";
+    lic.textContent = "CC BY-SA 4.0";
+    p2.appendChild(lic);
+    sec.appendChild(h2);
+    sec.appendChild(p);
+    sec.appendChild(ul);
+    sec.appendChild(p2);
+    main.appendChild(sec);
+  }
+
   function apply() {
     var locale = (document.documentElement.lang || "ar").toLowerCase();
     if (!DATA[locale]) locale = "ar";
     if (document.getElementById("features")) buildFeatures(locale);
+    buildReviews(locale);
+    buildPrices(locale);
+    buildCredits(locale);
     if (document.getElementById("prices") && !document.getElementById("payments")) {
       var prices = document.getElementById("prices");
       if (prices && prices.parentNode) prices.parentNode.insertBefore(buildPayments(locale), prices.nextSibling);

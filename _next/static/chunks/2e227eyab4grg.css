@@ -63,3 +63,25 @@
 #fleet button[data-vehicle="vip"] .mt-auto span.text-sm,
 #fleet button[data-vehicle="minibus"] .mt-auto span.text-sm,
 #fleet button[data-vehicle="bus"] .mt-auto span.text-sm{font-weight:600;color:#0b3227}
+
+/* ===== Rafada: photos for the four remaining fleet cards (CSS only, no React change) ===== */
+#fleet button[data-vehicle="luxury"]::before,
+#fleet button[data-vehicle="vip"]::before,
+#fleet button[data-vehicle="minibus"]::before,
+#fleet button[data-vehicle="bus"]::before{
+  content:"";
+  display:block;
+  width:100%;
+  aspect-ratio:16/10;
+  margin-bottom:1rem;
+  border-radius:.85rem;
+  background-color:transparent;
+  background-repeat:no-repeat;
+  background-position:center;
+  background-size:contain;
+  transition:transform .5s ease-out;
+}
+#fleet button[data-vehicle="luxury"]::before{background-image:url("/-rafada-transfer-site/media/cars/taurus.webp")}
+#fleet button[data-vehicle="vip"]::before{background-image:url("/-rafada-transfer-site/media/cars/vip.webp")}
+#fleet button[data-vehicle="minibus"]::before{background-image:url("/-rafada-transfer-site/media/cars/minibus.webp")}
+#fleet button[data-vehicle="bus"]::before{background-image:url("/-rafada-transfer-site/media/cars/bus.webp")}
